@@ -14,7 +14,7 @@ One role, five tested workflows, shipped as an app and a premium toolkit — not
 
 ## The problem
 
-One role, five tested workflows, shipped as an app and a premium toolkit — not another 50-prompt PDF.
+Global buyers pay $47-97 for workflow assets, not for a PDF of prompts. Narrow roles with business budgets are underserved, but the packaging bar is now an app, not a document.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
