@@ -11,7 +11,7 @@
 | **Format** | Series, one role per title |
 | **Status** | **Phase 2. The portfolio's margin engine.** |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -178,7 +178,7 @@ A 30-day refund, stated plainly. It raises conversion far more than it costs, an
 | **You own the buyer's email** | The compounding asset. Amazon never gives you this |
 | **~30% incremental effort [A]** | The pipeline and research are already paid for |
 | **Funds everything downstream** | Field research for [01](01-government-scheme-citizen-guides.md), CA review for [04](04-freelancer-gst-itr-guides.md) |
-| **Proves the direct channel** | The most informative gate in the plan — see [README §14](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#14-phase-plan-with-gates-and-kill-criteria) |
+| **Proves the direct channel** | The most informative gate in the plan — see [README §14](README.md |
 
 ---
 
@@ -302,8 +302,8 @@ A 30-day refund, stated plainly. It raises conversion far more than it costs, an
 | **Premium packaging module** | **Built here** | Reused by [01](01-government-scheme-citizen-guides.md)'s kit, [04](04-freelancer-gst-itr-guides.md)'s toolkit, [08](08-ai-for-licensed-professions.md) |
 | **Direct-sales funnel** | **Built here** | Reused by every subsequent title |
 
-> **The premium packaging module and the direct funnel are the two assets this title contributes to the portfolio.** They are worth more than the title's own revenue, because every later product's economics depend on them — see [README §10.3](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#103-break-even-which-is-the-only-number-that-matters).
+> **The premium packaging module and the direct funnel are the two assets this title contributes to the portfolio.** They are worth more than the title's own revenue, because every later product's economics depend on them — see [README §10.3](README.md.
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [03 — India Edition](03-ai-playbooks-indian-professions.md) · [08 — Licensed Professions](08-ai-for-licensed-professions.md) · [11 — Career Transition](11-career-transition-playbooks.md)*
+*Related: [Playbook README](README.md · [03 — India Edition](03-ai-playbooks-indian-professions.md) · [08 — Licensed Professions](08-ai-for-licensed-professions.md) · [11 — Career Transition](11-career-transition-playbooks.md)*
